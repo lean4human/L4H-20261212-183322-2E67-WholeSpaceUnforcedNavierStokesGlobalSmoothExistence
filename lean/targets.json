@@ -31,8 +31,8 @@
         "locator": "Page 2, alternative A, equations 1–4 and 6–7.",
         "path": "README.md",
         "prior_credit": "Charles L. Fefferman prepared the official Clay problem description. The Formal Conjectures Authors supplied the corresponding formal statement.",
-        "revision": "960475c9669d48739a95c4030bc57d1760c919a8",
-        "sha256": "ddf0cd29cad04d8583e1b92273b77d704ee5195f9d978099c42b38823f056511"
+        "revision": "e09dcedda174c49366311b33a557d91daa399f7c",
+        "sha256": "4964272eb06dbb1eaf420df1bb4dad38533a60efa339b10d3b313e85d6fde088"
       },
       "state": "preparing",
       "target_digest": "4a94edb565ecd7885afa68921699305261856cfaaa2570c0391cad9a0e4e7504"
